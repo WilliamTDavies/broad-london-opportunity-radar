@@ -1,14 +1,14 @@
 {
-  "coverage_warning": "25 verified roles and 1299 possible roles from 16 role-producing sources; 18 additional official pages are change-monitored but cannot publish roles by themselves. Coverage is selective, not comprehensive; curated records require scheduled official-page re-verification.",
-  "data_updated_at": "2026-12-07T00:22:45.607075+00:00",
+  "coverage_warning": "25 verified roles and 1301 possible roles from 16 role-producing sources; 18 additional official pages are change-monitored but cannot publish roles by themselves. Coverage is selective, not comprehensive; curated records require scheduled official-page re-verification.",
+  "data_updated_at": "2026-12-07T13:42:19.496989+00:00",
   "employers_monitored": 34,
   "failed_sources": 8,
   "healthy_sources": 8,
-  "listings_scanned": 6479,
+  "listings_scanned": 6536,
   "monitor_only_sources": 18,
   "open_verified_roles": 25,
-  "possible_roles": 1299,
+  "possible_roles": 1301,
   "publishing_sources": 16,
   "recent_cycle_unstated": 0,
-  "review_queue": 77
+  "review_queue": 78
 }
